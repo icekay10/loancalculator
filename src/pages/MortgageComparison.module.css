@@ -1,0 +1,918 @@
+.container {
+  min-height: 100vh;
+  padding: 0 2rem;
+}
+
+.main {
+  padding: 2rem 0;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Hero Section */
+.hero {
+  text-align: center;
+  padding: 4rem 0;
+  max-width: 1200px;
+}
+
+.title {
+  margin: 0;
+  line-height: 1.2;
+  font-size: 3.2rem;
+  text-align: center;
+  color: white;
+  margin-bottom: 1rem;
+}
+
+.subtitle {
+  font-size: 1.5rem;
+  color: rgba(255, 255, 255, 0.9);
+  margin-bottom: 2rem;
+  font-weight: 300;
+}
+
+.description {
+  text-align: center;
+  line-height: 1.6;
+  font-size: 1.3rem;
+  max-width: 1000px;
+  margin: 2rem auto;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.ctaContainer {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  margin-top: 3rem;
+  flex-wrap: wrap;
+}
+
+.primaryButton {
+  background: rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  border-radius: 8px;
+  padding: 1rem 2rem;
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1.1rem;
+  transition: all 0.3s ease;
+  backdrop-filter: blur(10px);
+}
+
+.primaryButton:hover {
+  background: rgba(255, 255, 255, 0.25);
+  border-color: rgba(255, 255, 255, 0.7);
+  transform: translateY(-2px);
+}
+
+.secondaryButton {
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 8px;
+  padding: 1rem 2rem;
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1.1rem;
+  transition: all 0.3s ease;
+}
+
+.secondaryButton:hover {
+  border-color: rgba(255, 255, 255, 0.6);
+  background: rgba(255, 255, 255, 0.05);
+}
+
+/* Key Statistics */
+.keyStats {
+  width: 100%;
+  max-width: 1200px;
+  margin: 3rem 0;
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.statCard {
+  padding: 2rem;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 12px;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.statCard:hover {
+  transform: translateY(-5px);
+  border-color: rgba(255, 255, 255, 0.4);
+}
+
+.statNumber {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: white;
+  margin-bottom: 0.5rem;
+  line-height: 1;
+}
+
+.statCard h3 {
+  color: rgba(255, 255, 255, 0.95);
+  margin-bottom: 1rem;
+  font-size: 1.2rem;
+}
+
+.statCard p {
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 0.95rem;
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* Content Sections */
+.contentSection {
+  width: 100%;
+  max-width: 1200px;
+  margin: 4rem 0;
+  padding: 0 1rem;
+}
+
+.sectionTitle {
+  font-size: 2.5rem;
+  text-align: center;
+  color: white;
+  margin-bottom: 2rem;
+  line-height: 1.3;
+}
+
+.subSectionTitle {
+  font-size: 1.8rem;
+  color: white;
+  margin-bottom: 1.5rem;
+  line-height: 1.4;
+}
+
+.contentCard {
+  padding: 3rem;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 16px;
+  backdrop-filter: blur(10px);
+}
+
+.contentIntro {
+  font-size: 1.2rem;
+  line-height: 1.7;
+  color: rgba(255, 255, 255, 0.9);
+  margin-bottom: 2.5rem;
+}
+
+/* Comparison Table */
+.comparisonTable {
+  margin: 2.5rem 0;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.tableHeader {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 1.2rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.tableRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  padding: 1rem 1.2rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.tableRowHighlight {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  padding: 1.2rem;
+  background: rgba(255, 255, 255, 0.08);
+  font-weight: 600;
+}
+
+.tableCell {
+  color: rgba(255, 255, 255, 0.9);
+  padding: 0.5rem 0;
+}
+
+.tableHeader .tableCell {
+  font-weight: 600;
+  color: white;
+}
+
+/* Key Insights */
+.keyInsights {
+  margin-top: 2.5rem;
+  padding: 1.5rem;
+  background: rgba(255, 255, 255, 0.05);
+  border-left: 4px solid rgba(255, 255, 255, 0.3);
+  border-radius: 0 8px 8px 0;
+}
+
+.keyInsights h3 {
+  color: white;
+  margin-bottom: 1rem;
+  font-size: 1.3rem;
+}
+
+.keyInsights p {
+  color: rgba(255, 255, 255, 0.85);
+  line-height: 1.6;
+  margin-bottom: 1rem;
+}
+
+.bulletList {
+  list-style-type: none;
+  padding-left: 0;
+  margin: 1.5rem 0;
+}
+
+.bulletList li {
+  color: rgba(255, 255, 255, 0.85);
+  line-height: 1.6;
+  margin-bottom: 0.8rem;
+  padding-left: 1.5rem;
+  position: relative;
+}
+
+.bulletList li:before {
+  content: "•";
+  color: rgba(255, 255, 255, 0.6);
+  position: absolute;
+  left: 0;
+  font-size: 1.2rem;
+}
+
+/* Amortization Example */
+.amortizationExample {
+  margin: 2.5rem 0;
+  padding: 2rem;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 12px;
+}
+
+.amortizationHeader {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.amortizationHeader h4 {
+  color: white;
+  font-size: 1.4rem;
+  margin-bottom: 0.5rem;
+}
+
+.amortizationHeader p {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.amortizationGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.yearBlock {
+  padding: 1.5rem;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+}
+
+.yearBlock h5 {
+  color: white;
+  margin-bottom: 1rem;
+  font-size: 1.2rem;
+  text-align: center;
+}
+
+.comparisonDetail {
+  margin-top: 1rem;
+}
+
+.detailItem {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px dashed rgba(255, 255, 255, 0.1);
+}
+
+.detailLabel {
+  color: rgba(255, 255, 255, 0.8);
+  font-weight: 500;
+}
+
+.detailValue {
+  color: rgba(255, 255, 255, 0.9);
+  font-weight: 500;
+}
+
+.detailHighlight {
+  margin-top: 1rem;
+  padding: 0.8rem;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 6px;
+  text-align: center;
+  color: rgba(255, 255, 255, 0.95);
+  font-size: 0.95rem;
+}
+
+/* Calculator Integration */
+.calculatorIntegration {
+  margin-top: 2.5rem;
+  padding: 1.5rem;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 12px;
+}
+
+.calculatorIntegration h4 {
+  color: white;
+  margin-bottom: 1rem;
+  font-size: 1.3rem;
+}
+
+.inlineLink {
+  color: rgba(255, 255, 255, 0.9);
+  text-decoration: underline;
+  transition: color 0.3s ease;
+}
+
+.inlineLink:hover {
+  color: white;
+}
+
+.calculatorCta {
+  margin-top: 1.5rem;
+  text-align: center;
+}
+
+.calculatorButton {
+  display: inline-block;
+  padding: 1rem 2rem;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 8px;
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.calculatorButton:hover {
+  background: rgba(255, 255, 255, 0.2);
+  border-color: rgba(255, 255, 255, 0.5);
+  transform: translateY(-2px);
+}
+
+/* Trade-off Analysis */
+.tradeoffAnalysis {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  margin: 2.5rem 0;
+}
+
+.tradeoffColumn {
+  padding: 1.5rem;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 12px;
+}
+
+.tradeoffColumn h4 {
+  color: white;
+  margin-bottom: 1rem;
+  font-size: 1.2rem;
+}
+
+/* Investment Comparison */
+.investmentComparison {
+  margin-top: 3rem;
+}
+
+.scenarioBox {
+  padding: 2rem;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 12px;
+  margin-top: 1.5rem;
+}
+
+.scenarioBox h5 {
+  color: white;
+  margin-bottom: 1.5rem;
+  font-size: 1.3rem;
+  text-align: center;
+}
+
+.scenarioGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  margin-bottom: 1.5rem;
+}
+
+.scenario {
+  padding: 1.5rem;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+}
+
+.scenario h6 {
+  color: white;
+  margin-bottom: 1rem;
+  font-size: 1.1rem;
+}
+
+.scenario ul {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+.scenario li {
+  color: rgba(255, 255, 255, 0.85);
+  line-height: 1.6;
+  margin-bottom: 0.8rem;
+  padding-left: 1.2rem;
+  position: relative;
+}
+
+.scenario li:before {
+  content: "▸";
+  color: rgba(255, 255, 255, 0.6);
+  position: absolute;
+  left: 0;
+}
+
+.scenario .result {
+  color: rgba(255, 255, 255, 0.95) !important;
+  font-weight: 700 !important;
+  margin-top: 1rem !important;
+  font-size: 1.1rem !important;
+}
+
+.scenarioConclusion {
+  text-align: center;
+  color: rgba(255, 255, 255, 0.9) !important;
+  font-size: 1.1rem !important;
+  padding: 1rem;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 8px;
+  margin-top: 1.5rem !important;
+}
+
+/* Scenario Cards */
+.scenarioCards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+  margin: 2.5rem 0;
+}
+
+.scenarioCard {
+  padding: 2rem;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 12px;
+  transition: transform 0.3s ease;
+}
+
+.scenarioCard:hover {
+  transform: translateY(-5px);
+  border-color: rgba(255, 255, 255, 0.3);
+}
+
+.scenarioCard h3 {
+  color: white;
+  margin-bottom: 0.8rem;
+  font-size: 1.2rem;
+}
+
+.scenarioCard p {
+  color: rgba(255, 255, 255, 0.8);
+  margin-bottom: 1.2rem;
+  font-size: 0.95rem;
+}
+
+.scenarioCard ul {
+  list-style-type: none;
+  padding-left: 0;
+  margin-bottom: 1.5rem;
+}
+
+.scenarioCard li {
+  color: rgba(255, 255, 255, 0.75);
+  line-height: 1.5;
+  margin-bottom: 0.5rem;
+  padding-left: 1.2rem;
+  position: relative;
+  font-size: 0.9rem;
+}
+
+.scenarioCard li:before {
+  content: "•";
+  color: rgba(255, 255, 255, 0.6);
+  position: absolute;
+  left: 0;
+}
+
+.scenarioStats {
+  padding-top: 1rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 0.9rem;
+}
+
+/* Cash Flow Analysis */
+.cashFlowAnalysis {
+  margin-top: 2rem;
+}
+
+.cashFlowGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  margin-bottom: 2.5rem;
+}
+
+.cashFlowItem {
+  padding: 1.5rem;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+}
+
+.cashFlowItem h4 {
+  color: white;
+  margin-bottom: 1rem;
+  font-size: 1.2rem;
+}
+
+.cashFlowItem ul {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+.cashFlowItem li {
+  color: rgba(255, 255, 255, 0.85);
+  line-height: 1.6;
+  margin-bottom: 0.8rem;
+  padding-left: 1.2rem;
+  position: relative;
+}
+
+.cashFlowItem li:before {
+  content: "•";
+  color: rgba(255, 255, 255, 0.6);
+  position: absolute;
+  left: 0;
+}
+
+/* Ratio Analysis */
+.cashFlowRule {
+  padding: 2rem;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 12px;
+}
+
+.ratioComparison {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  margin: 1.5rem 0;
+}
+
+.ratioBox {
+  padding: 1.5rem;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  text-align: center;
+}
+
+.ratioBox h5 {
+  color: white;
+  margin-bottom: 1rem;
+  font-size: 1.1rem;
+}
+
+.ratioBox p {
+  color: rgba(255, 255, 255, 0.85);
+  margin-bottom: 0.5rem;
+  font-size: 0.95rem;
+}
+
+.ratioConclusion {
+  margin-top: 1.5rem !important;
+  padding: 1rem;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 8px;
+  color: rgba(255, 255, 255, 0.9) !important;
+  font-size: 1rem !important;
+}
+
+/* Acceleration Strategies */
+.accelerationStrategies {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+  margin: 2.5rem 0;
+}
+
+.strategy {
+  padding: 1.5rem;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+}
+
+.strategy h4 {
+  color: white;
+  margin-bottom: 1rem;
+  font-size: 1.2rem;
+}
+
+.strategy p {
+  color: rgba(255, 255, 255, 0.85);
+  margin-bottom: 1rem;
+  font-size: 0.95rem;
+}
+
+/* Acceleration Table */
+.accelerationCalculator {
+  margin-top: 3rem;
+}
+
+.accelerationTable {
+  margin: 1.5rem 0;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.accelerationTable .tableHeader {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr 1fr;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 1rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.accelerationTable .tableRow {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr 1fr;
+  padding: 1rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.accelerationTable .tableRow:last-child {
+  border-bottom: none;
+}
+
+.tableNote {
+  margin-top: 1.5rem !important;
+  color: rgba(255, 255, 255, 0.8) !important;
+  font-size: 0.95rem !important;
+  text-align: center;
+}
+
+/* Decision Framework */
+.decisionFramework {
+  width: 100%;
+  max-width: 1000px;
+  margin: 4rem 0;
+}
+
+.frameworkCard {
+  padding: 3rem;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 16px;
+}
+
+.frameworkCard h3 {
+  color: white;
+  margin: 2rem 0 1rem 0;
+  font-size: 1.4rem;
+}
+
+.frameworkCard h3:first-child {
+  margin-top: 0;
+}
+
+.checklist {
+  list-style-type: none;
+  padding-left: 0;
+  margin-bottom: 2rem;
+}
+
+.checklist li {
+  color: rgba(255, 255, 255, 0.9);
+  line-height: 1.6;
+  margin-bottom: 0.8rem;
+  padding-left: 2rem;
+  position: relative;
+}
+
+.checklist li:before {
+  content: "✓";
+  color: #4ade80;
+  position: absolute;
+  left: 0;
+  font-weight: bold;
+}
+
+.frameworkNote {
+  margin-top: 2rem;
+  padding: 1.5rem;
+  background: rgba(255, 255, 255, 0.05);
+  border-left: 4px solid rgba(255, 255, 255, 0.3);
+  border-radius: 0 8px 8px 0;
+}
+
+.frameworkNote h4 {
+  color: white;
+  margin-bottom: 0.8rem;
+  font-size: 1.2rem;
+}
+
+.frameworkNote p {
+  color: rgba(255, 255, 255, 0.85);
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Final CTA */
+.finalCta {
+  text-align: center;
+  padding: 4rem 2rem;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 15px;
+  margin: 4rem 0;
+  max-width: 1000px;
+}
+
+.finalCta h2 {
+  color: white;
+  font-size: 2.2rem;
+  margin-bottom: 1rem;
+}
+
+.finalCta p {
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.ctaSubtext {
+  font-size: 0.9rem !important;
+  color: rgba(255, 255, 255, 0.6) !important;
+  margin-top: 1.5rem !important;
+  margin-bottom: 2.5rem !important;
+}
+
+.benefitsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2.5rem;
+}
+
+.benefit {
+  padding: 1.5rem;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+}
+
+.benefit h3 {
+  color: white;
+  margin-bottom: 0.8rem;
+  font-size: 1.1rem;
+}
+
+.benefit p {
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 0.9rem;
+  margin: 0;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .container {
+    padding: 0 1rem;
+  }
+
+  .title {
+    font-size: 2.2rem;
+  }
+
+  .subtitle {
+    font-size: 1.2rem;
+  }
+
+  .description {
+    font-size: 1.1rem;
+  }
+
+  .ctaContainer {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .primaryButton, .secondaryButton {
+    width: 100%;
+    max-width: 300px;
+    text-align: center;
+  }
+
+  .sectionTitle {
+    font-size: 2rem;
+  }
+
+  .contentCard {
+    padding: 1.5rem;
+  }
+
+  .statsGrid, .scenarioCards, .accelerationStrategies {
+    grid-template-columns: 1fr;
+  }
+
+  .tableHeader, .tableRow, .tableRowHighlight,
+  .accelerationTable .tableHeader, .accelerationTable .tableRow {
+    grid-template-columns: 1fr;
+    gap: 0.5rem;
+  }
+
+  .tableCell, .accelerationTable .tableHeader div, .accelerationTable .tableRow div {
+    padding: 0.5rem 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  .tableCell:last-child, .accelerationTable .tableHeader div:last-child,
+  .accelerationTable .tableRow div:last-child {
+    border-bottom: none;
+  }
+
+  .amortizationGrid, .tradeoffAnalysis, .scenarioGrid,
+  .cashFlowGrid, .ratioComparison {
+    grid-template-columns: 1fr;
+  }
+
+  .finalCta {
+    padding: 2rem 1rem;
+    margin: 2rem 0;
+  }
+
+  .finalCta h2 {
+    font-size: 1.8rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero {
+    padding: 2rem 0;
+  }
+
+  .title {
+    font-size: 1.8rem;
+  }
+
+  .card {
+    padding: 1.5rem;
+  }
+
+  .benefit, .faqItem, .step {
+    padding: 1.5rem;
+  }
+
+  .statCard, .scenarioCard, .strategy {
+    padding: 1.2rem;
+  }
+}

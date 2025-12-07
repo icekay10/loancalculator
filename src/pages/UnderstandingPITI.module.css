@@ -1,0 +1,1194 @@
+.container {
+  min-height: 100vh;
+  padding: 0 2rem;
+}
+
+.main {
+  padding: 2rem 0;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Hero Section */
+.hero {
+  text-align: center;
+  padding: 4rem 0;
+  max-width: 1200px;
+}
+
+.title {
+  margin: 0;
+  line-height: 1.2;
+  font-size: 3.2rem;
+  text-align: center;
+  color: white;
+  margin-bottom: 1rem;
+}
+
+.subtitle {
+  font-size: 1.5rem;
+  color: rgba(255, 255, 255, 0.9);
+  margin-bottom: 2rem;
+  font-weight: 300;
+}
+
+.description {
+  text-align: center;
+  line-height: 1.6;
+  font-size: 1.3rem;
+  max-width: 1000px;
+  margin: 2rem auto;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.ctaContainer {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  margin-top: 3rem;
+  flex-wrap: wrap;
+}
+
+.primaryButton {
+  background: rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  border-radius: 8px;
+  padding: 1rem 2rem;
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1.1rem;
+  transition: all 0.3s ease;
+  backdrop-filter: blur(10px);
+}
+
+.primaryButton:hover {
+  background: rgba(255, 255, 255, 0.25);
+  border-color: rgba(255, 255, 255, 0.7);
+  transform: translateY(-2px);
+}
+
+.secondaryButton {
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 8px;
+  padding: 1rem 2rem;
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1.1rem;
+  transition: all 0.3s ease;
+}
+
+.secondaryButton:hover {
+  border-color: rgba(255, 255, 255, 0.6);
+  background: rgba(255, 255, 255, 0.05);
+}
+
+/* Key Statistics */
+.keyStats {
+  width: 100%;
+  max-width: 1200px;
+  margin: 3rem 0;
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.statCard {
+  padding: 2rem;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 12px;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.statCard:hover {
+  transform: translateY(-5px);
+  border-color: rgba(255, 255, 255, 0.4);
+}
+
+.statNumber {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: white;
+  margin-bottom: 0.5rem;
+  line-height: 1;
+}
+
+.statCard h3 {
+  color: rgba(255, 255, 255, 0.95);
+  margin-bottom: 1rem;
+  font-size: 1.2rem;
+}
+
+.statCard p {
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 0.95rem;
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* Content Sections */
+.contentSection {
+  width: 100%;
+  max-width: 1200px;
+  margin: 4rem 0;
+  padding: 0 1rem;
+}
+
+.sectionTitle {
+  font-size: 2.5rem;
+  text-align: center;
+  color: white;
+  margin-bottom: 2rem;
+  line-height: 1.3;
+}
+
+.subSectionTitle {
+  font-size: 1.8rem;
+  color: white;
+  margin-bottom: 1.5rem;
+  line-height: 1.4;
+}
+
+.contentCard {
+  padding: 3rem;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 16px;
+  backdrop-filter: blur(10px);
+}
+
+.contentIntro {
+  font-size: 1.2rem;
+  line-height: 1.7;
+  color: rgba(255, 255, 255, 0.9);
+  margin-bottom: 2.5rem;
+}
+
+/* PITI Visualization */
+.pitiVisualization {
+  margin: 2.5rem 0;
+}
+
+.pitiChart {
+  padding: 2rem;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 12px;
+}
+
+.pitiChart h4 {
+  color: white;
+  margin-bottom: 1.5rem;
+  text-align: center;
+  font-size: 1.3rem;
+}
+
+.chartContainer {
+  display: flex;
+  height: 60px;
+  border-radius: 8px;
+  overflow: hidden;
+  margin-bottom: 1.5rem;
+}
+
+.chartSegment {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.3s ease;
+}
+
+.chartSegment:hover {
+  transform: scale(1.05);
+}
+
+.chartLabel {
+  color: white;
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+.chartNote {
+  text-align: center;
+  color: rgba(255, 255, 255, 0.85) !important;
+  font-size: 1rem !important;
+  padding: 1rem;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 8px;
+  margin: 0 !important;
+}
+
+/* Components Grid */
+.componentsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  margin-top: 3rem;
+}
+
+.componentCard {
+  padding: 1.5rem;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.componentCard:hover {
+  transform: translateY(-5px);
+  border-color: rgba(255, 255, 255, 0.3);
+}
+
+.componentIcon {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.componentCard h3 {
+  color: white;
+  margin-bottom: 1rem;
+  font-size: 1.2rem;
+}
+
+.componentCard p {
+  color: rgba(255, 255, 255, 0.85);
+  margin-bottom: 1.5rem;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.componentDetail {
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 0.85rem;
+  margin-bottom: 0.8rem;
+  text-align: left;
+  padding-left: 0.5rem;
+  border-left: 2px solid rgba(255, 255, 255, 0.2);
+}
+
+/* Amortization Table */
+.amortizationExample {
+  margin: 2.5rem 0;
+}
+
+.amortizationExample h4 {
+  color: white;
+  margin-bottom: 1.5rem;
+  font-size: 1.3rem;
+}
+
+.amortizationTable {
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 1.5rem;
+}
+
+.tableHeader {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 1rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.tableRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+  padding: 1rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.tableRowHighlight {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+  padding: 1rem;
+  background: rgba(255, 255, 255, 0.08);
+  font-weight: 600;
+}
+
+.tableHeader div, .tableRow div, .tableRowHighlight div {
+  color: rgba(255, 255, 255, 0.9);
+  padding: 0.5rem;
+  text-align: center;
+}
+
+.tableHeader div {
+  font-weight: 600;
+  color: white;
+}
+
+.tableNote {
+  padding: 1rem;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 8px;
+  color: rgba(255, 255, 255, 0.85) !important;
+  font-size: 1rem !important;
+  margin: 0 !important;
+}
+
+/* Calculation Formula */
+.calculationFormula {
+  margin-top: 2.5rem;
+}
+
+.calculationFormula h4 {
+  color: white;
+  margin-bottom: 1.5rem;
+  font-size: 1.3rem;
+}
+
+.formulaBox {
+  padding: 1.5rem;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 12px;
+  margin-bottom: 2rem;
+}
+
+.formulaBox p {
+  color: rgba(255, 255, 255, 0.9);
+  margin-bottom: 1rem;
+}
+
+.formula {
+  font-family: monospace;
+  font-size: 1.2rem;
+  color: rgba(255, 255, 255, 0.95);
+  background: rgba(0, 0, 0, 0.2);
+  padding: 1rem;
+  border-radius: 8px;
+  display: block;
+  margin: 1rem 0;
+  text-align: center;
+}
+
+.formulaExplanation ul {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+.formulaExplanation li {
+  color: rgba(255, 255, 255, 0.85);
+  line-height: 1.6;
+  margin-bottom: 0.5rem;
+  padding-left: 1.2rem;
+  position: relative;
+}
+
+.formulaExplanation li:before {
+  content: "•";
+  color: rgba(255, 255, 255, 0.6);
+  position: absolute;
+  left: 0;
+}
+
+.exampleCalculation {
+  padding: 1.5rem;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 12px;
+}
+
+.exampleCalculation h5 {
+  color: white;
+  margin-bottom: 1rem;
+  font-size: 1.1rem;
+}
+
+.calcSteps {
+  margin: 1.5rem 0;
+}
+
+.calcStep {
+  display: flex;
+  align-items: center;
+  margin-bottom: 1rem;
+  padding: 0.8rem;
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 6px;
+}
+
+.stepNumber {
+  width: 30px;
+  height: 30px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  color: white;
+  margin-right: 1rem;
+  flex-shrink: 0;
+}
+
+.stepText {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 0.95rem;
+}
+
+.calcConclusion {
+  color: rgba(255, 255, 255, 0.9) !important;
+  font-size: 1rem !important;
+  padding: 1rem;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 8px;
+  margin: 0 !important;
+}
+
+/* Taxes & Insurance Breakdown */
+.tiBreakdown {
+  margin: 2.5rem 0;
+}
+
+.tiCategory {
+  margin-bottom: 2.5rem;
+}
+
+.tiCategory h4 {
+  color: white;
+  margin-bottom: 1.5rem;
+  font-size: 1.3rem;
+}
+
+.tiDetails {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
+.detailCard {
+  padding: 1.5rem;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+}
+
+.detailCard h5 {
+  color: white;
+  margin-bottom: 1rem;
+  font-size: 1.1rem;
+}
+
+.detailCard ul {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+.detailCard li {
+  color: rgba(255, 255, 255, 0.85);
+  line-height: 1.5;
+  margin-bottom: 0.8rem;
+  padding-left: 1.2rem;
+  position: relative;
+  font-size: 0.9rem;
+}
+
+.detailCard li:before {
+  content: "•";
+  color: rgba(255, 255, 255, 0.6);
+  position: absolute;
+  left: 0;
+}
+
+/* Cost Comparison */
+.costComparison {
+  margin-top: 3rem;
+}
+
+.costComparison h4 {
+  color: white;
+  margin-bottom: 1.5rem;
+  font-size: 1.3rem;
+  text-align: center;
+}
+
+.comparisonExample {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  margin-bottom: 1.5rem;
+}
+
+.comparisonSide {
+  padding: 2rem;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  text-align: center;
+}
+
+.comparisonSide h5 {
+  color: white;
+  margin-bottom: 1rem;
+  font-size: 1.1rem;
+}
+
+.paymentAmount {
+  font-size: 2rem !important;
+  font-weight: 700 !important;
+  color: rgba(255, 255, 255, 0.95) !important;
+  margin: 1rem 0 !important;
+}
+
+.comparisonSide p {
+  color: rgba(255, 255, 255, 0.85);
+  margin-bottom: 0.8rem;
+  font-size: 0.95rem;
+}
+
+.warning {
+  color: #f87171 !important;
+  font-weight: 600 !important;
+  margin-top: 1rem !important;
+}
+
+.success {
+  color: #4ade80 !important;
+  font-weight: 600 !important;
+  margin-top: 1rem !important;
+}
+
+.comparisonConclusion {
+  text-align: center;
+  color: rgba(255, 255, 255, 0.9) !important;
+  font-size: 1.1rem !important;
+  padding: 1rem;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 8px;
+  margin: 0 !important;
+}
+
+/* Escrow Explanation */
+.escrowExplanation {
+  margin-top: 2.5rem;
+}
+
+.escrowVisual {
+  margin-bottom: 2.5rem;
+}
+
+.escrowVisual h4 {
+  color: white;
+  margin-bottom: 1.5rem;
+  font-size: 1.3rem;
+  text-align: center;
+}
+
+.escrowFlow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.flowStep {
+  flex: 1;
+  min-width: 200px;
+  padding: 1.5rem;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  text-align: center;
+}
+
+.flowNumber {
+  width: 40px;
+  height: 40px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  color: white;
+  margin: 0 auto 1rem;
+}
+
+.flowContent h5 {
+  color: white;
+  margin-bottom: 0.5rem;
+  font-size: 1rem;
+}
+
+.flowContent p {
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 0.9rem;
+  margin: 0;
+}
+
+.flowArrow {
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.escrowBenefits {
+  margin-bottom: 2.5rem;
+}
+
+.escrowBenefits h4 {
+  color: white;
+  margin-bottom: 1.5rem;
+  font-size: 1.3rem;
+}
+
+.benefitsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+}
+
+.benefitItem {
+  padding: 1.5rem;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  text-align: center;
+}
+
+.benefitItem h5 {
+  color: white;
+  margin-bottom: 0.8rem;
+  font-size: 1rem;
+}
+
+.benefitItem p {
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 0.85rem;
+  margin: 0;
+}
+
+.escrowRequirements {
+  margin-top: 2.5rem;
+}
+
+.escrowRequirements h4 {
+  color: white;
+  margin-bottom: 1.5rem;
+  font-size: 1.3rem;
+}
+
+.requirementsTable {
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 1.5rem;
+}
+
+.reqRow {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  padding: 1rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.reqRow:last-child {
+  border-bottom: none;
+}
+
+.reqCondition {
+  color: rgba(255, 255, 255, 0.95);
+  font-weight: 500;
+  padding-right: 1rem;
+}
+
+.reqExplanation {
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 0.95rem;
+}
+
+.reqNote {
+  padding: 1rem;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 8px;
+  color: rgba(255, 255, 255, 0.85) !important;
+  font-size: 0.95rem !important;
+  margin: 0 !important;
+}
+
+/* Estimation Guide */
+.estimationGuide {
+  margin-top: 2.5rem;
+}
+
+.estimationStep {
+  margin-bottom: 2.5rem;
+  padding: 1.5rem;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+}
+
+.stepHeader {
+  display: flex;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.stepIcon {
+  font-size: 2rem;
+  margin-right: 1rem;
+}
+
+.stepHeader h4 {
+  color: white;
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+.stepContent ul {
+  list-style-type: none;
+  padding-left: 0;
+  margin-bottom: 1.5rem;
+}
+
+.stepContent li {
+  color: rgba(255, 255, 255, 0.85);
+  line-height: 1.6;
+  margin-bottom: 0.8rem;
+  padding-left: 1.2rem;
+  position: relative;
+  font-size: 0.95rem;
+}
+
+.stepContent li:before {
+  content: "•";
+  color: rgba(255, 255, 255, 0.6);
+  position: absolute;
+  left: 0;
+}
+
+.toolExample {
+  padding: 1.5rem;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 10px;
+  margin-top: 1.5rem;
+}
+
+.toolExample h5 {
+  color: white;
+  margin-bottom: 1rem;
+  font-size: 1rem;
+}
+
+.toolExample p, .toolExample ul {
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 0.9rem;
+  margin-bottom: 0.5rem;
+}
+
+.toolExample ul {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+.toolExample li {
+  margin-bottom: 0.5rem;
+  padding-left: 1.5rem;
+  position: relative;
+}
+
+.toolExample li:before {
+  content: "☑️";
+  position: absolute;
+  left: 0;
+}
+
+.calculatorCta {
+  text-align: center;
+  margin-top: 1.5rem;
+}
+
+.calculatorButton {
+  display: inline-block;
+  padding: 1rem 2rem;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 8px;
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.calculatorButton:hover {
+  background: rgba(255, 255, 255, 0.2);
+  border-color: rgba(255, 255, 255, 0.5);
+  transform: translateY(-2px);
+}
+
+/* Escrow Scenarios */
+.escrowScenarios {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+  margin: 2.5rem 0;
+}
+
+.scenario {
+  padding: 1.5rem;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+}
+
+.scenario h4 {
+  color: white;
+  margin-bottom: 1.5rem;
+  font-size: 1.2rem;
+  text-align: center;
+}
+
+.scenarioContent h5 {
+  color: rgba(255, 255, 255, 0.95);
+  margin: 1.5rem 0 0.8rem 0;
+  font-size: 1rem;
+}
+
+.scenarioContent h5:first-child {
+  margin-top: 0;
+}
+
+.scenarioContent p {
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 0.95rem;
+  margin-bottom: 0.8rem;
+}
+
+.scenarioContent ul {
+  list-style-type: none;
+  padding-left: 0;
+  margin-bottom: 1.5rem;
+}
+
+.scenarioContent li {
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 0.9rem;
+  line-height: 1.5;
+  margin-bottom: 0.5rem;
+  padding-left: 1.2rem;
+  position: relative;
+}
+
+.scenarioContent li:before {
+  content: "•";
+  color: rgba(255, 255, 255, 0.6);
+  position: absolute;
+  left: 0;
+}
+
+.exampleBox {
+  padding: 1.5rem;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 8px;
+  margin-top: 1.5rem;
+}
+
+.exampleBox h5 {
+  color: white;
+  margin-bottom: 1rem;
+  font-size: 1rem;
+}
+
+.exampleBox p {
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 0.9rem;
+  margin-bottom: 0.5rem;
+}
+
+/* Escrow Action Steps */
+.escrowActionSteps {
+  margin-top: 3rem;
+}
+
+.escrowActionSteps h4 {
+  color: white;
+  margin-bottom: 1.5rem;
+  font-size: 1.3rem;
+  text-align: center;
+}
+
+.actionGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.actionCard {
+  padding: 1.5rem;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+}
+
+.actionCard h5 {
+  color: white;
+  margin-bottom: 1rem;
+  font-size: 1.1rem;
+}
+
+.actionCard ul {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+.actionCard li {
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 0.9rem;
+  line-height: 1.5;
+  margin-bottom: 0.8rem;
+  padding-left: 1.2rem;
+  position: relative;
+}
+
+.actionCard li:before {
+  content: "•";
+  color: rgba(255, 255, 255, 0.6);
+  position: absolute;
+  left: 0;
+}
+
+/* Checklist Section */
+.checklistSection {
+  width: 100%;
+  max-width: 1200px;
+  margin: 4rem 0;
+}
+
+.checklistCard {
+  padding: 3rem;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 16px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.checklistColumn h3 {
+  color: white;
+  margin-bottom: 1.5rem;
+  font-size: 1.3rem;
+}
+
+.checklist {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+.checklist li {
+  color: rgba(255, 255, 255, 0.9);
+  line-height: 1.6;
+  margin-bottom: 0.8rem;
+  padding-left: 2rem;
+  position: relative;
+  font-size: 0.95rem;
+}
+
+.checklist li:before {
+  content: "✓";
+  color: #4ade80;
+  position: absolute;
+  left: 0;
+  font-weight: bold;
+}
+
+.checklistNote {
+  grid-column: 1 / -1;
+  margin-top: 1.5rem;
+  padding: 1.5rem;
+  background: rgba(255, 255, 255, 0.05);
+  border-left: 4px solid rgba(255, 255, 255, 0.3);
+  border-radius: 0 8px 8px 0;
+}
+
+.checklistNote h4 {
+  color: white;
+  margin-bottom: 0.8rem;
+  font-size: 1.2rem;
+}
+
+.checklistNote p {
+  color: rgba(255, 255, 255, 0.85);
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Final CTA */
+.finalCta {
+  text-align: center;
+  padding: 4rem 2rem;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 15px;
+  margin: 4rem 0;
+  max-width: 1000px;
+}
+
+.finalCta h2 {
+  color: white;
+  font-size: 2.2rem;
+  margin-bottom: 1rem;
+}
+
+.finalCta p {
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.ctaSubtext {
+  font-size: 0.9rem !important;
+  color: rgba(255, 255, 255, 0.6) !important;
+  margin-top: 1.5rem !important;
+  margin-bottom: 2.5rem !important;
+}
+
+.benefitsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2.5rem;
+}
+
+.benefit {
+  padding: 1.5rem;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+}
+
+.benefit h3 {
+  color: white;
+  margin-bottom: 0.8rem;
+  font-size: 1.1rem;
+}
+
+.benefit p {
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 0.9rem;
+  margin: 0;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .container {
+    padding: 0 1rem;
+  }
+
+  .title {
+    font-size: 2.2rem;
+  }
+
+  .subtitle {
+    font-size: 1.2rem;
+  }
+
+  .description {
+    font-size: 1.1rem;
+  }
+
+  .ctaContainer {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .primaryButton, .secondaryButton {
+    width: 100%;
+    max-width: 300px;
+    text-align: center;
+  }
+
+  .sectionTitle {
+    font-size: 2rem;
+  }
+
+  .contentCard {
+    padding: 1.5rem;
+  }
+
+  .statsGrid, .componentsGrid, .tiDetails, .comparisonExample,
+  .benefitsGrid, .actionGrid, .escrowScenarios {
+    grid-template-columns: 1fr;
+  }
+
+  .escrowFlow {
+    flex-direction: column;
+  }
+
+  .flowArrow {
+    transform: rotate(90deg);
+    margin: 0.5rem 0;
+  }
+
+  .tableHeader, .tableRow, .tableRowHighlight,
+  .reqRow {
+    grid-template-columns: 1fr;
+    gap: 0.5rem;
+  }
+
+  .tableHeader div, .tableRow div, .tableRowHighlight div,
+  .reqCondition, .reqExplanation {
+    padding: 0.5rem 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  .tableHeader div:last-child, .tableRow div:last-child,
+  .tableRowHighlight div:last-child, .reqRow:last-child .reqCondition,
+  .reqRow:last-child .reqExplanation {
+    border-bottom: none;
+  }
+
+  .finalCta {
+    padding: 2rem 1rem;
+    margin: 2rem 0;
+  }
+
+  .finalCta h2 {
+    font-size: 1.8rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero {
+    padding: 2rem 0;
+  }
+
+  .title {
+    font-size: 1.8rem;
+  }
+
+  .card {
+    padding: 1.5rem;
+  }
+
+  .statCard, .componentCard, .detailCard, .scenario,
+  .actionCard, .benefit {
+    padding: 1.2rem;
+  }
+
+  .checklistCard {
+    padding: 1.5rem;
+  }
+}

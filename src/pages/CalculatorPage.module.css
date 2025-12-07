@@ -1,0 +1,266 @@
+/* page.module.css */
+.container {
+  min-height: 100vh;
+  padding: 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  background: #010B13;
+}
+
+.calculatorCard {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 15px;
+  padding: 2rem;
+  max-width: 800px;
+  width: 100%;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  color: white;
+}
+
+.title {
+  color: white;
+  text-align: center;
+  margin-bottom: 1rem;
+  font-size: 2.5rem;
+  font-weight: 700;
+}
+
+.description {
+  color: rgba(255, 255, 255, 0.85);
+  text-align: center;
+  margin-bottom: 2rem;
+  line-height: 1.6;
+  font-size: 1.1rem;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.inputGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.inputGroup label {
+  color: white;
+  font-weight: 600;
+  font-size: 1.05rem;
+}
+
+.inputGroup input {
+  padding: 0.85rem 1rem;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 10px;
+  background: rgba(0, 0, 0, 0.2);
+  color: white;
+  font-size: 1.1rem;
+  transition: all 0.3s ease;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.inputGroup input::placeholder {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.inputGroup input:focus {
+  outline: none;
+  border-color: rgba(64, 158, 255, 0.8);
+  box-shadow: 0 0 0 3px rgba(64, 158, 255, 0.2);
+  background: rgba(0, 0, 0, 0.3);
+}
+
+.error {
+  color: #ff6b6b;
+  background: rgba(255, 107, 107, 0.15);
+  padding: 0.75rem;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 107, 107, 0.3);
+  font-weight: 500;
+  text-align: center;
+}
+
+.calculateButton {
+  padding: 1.1rem;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid white;
+  border: none;
+  border-radius: 10px;
+  color: white;
+  font-size: 1.2rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 0.5rem;
+  
+}
+
+.calculateButton:hover {
+  transform: translateY(-2px);
+  
+}
+
+.calculateButton:active {
+  transform: translateY(0);
+}
+
+.results {
+  margin-top: 2.5rem;
+  padding: 1.8rem;
+  background: rgba(0, 0, 0, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
+
+.results h2 {
+  color: white;
+  margin-bottom: 1.5rem;
+  text-align: center;
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+.resultItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+  color: white;
+  font-size: 1.15rem;
+}
+
+.resultItem:last-child {
+  border-bottom: none;
+}
+
+.resultItem span:first-child {
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.resultItem span:last-child {
+  font-weight: 700;
+  color: #4facfe;
+}
+
+.charts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.8rem;
+  margin-top: 2.5rem;
+}
+
+.chartContainer {
+  background: rgba(0, 0, 0, 0.25);
+  border-radius: 12px;
+  padding: 1.5rem;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.chartContainer h3 {
+  text-align: center;
+  margin-bottom: 1.2rem;
+  color: white;
+  font-size: 1.4rem;
+  font-weight: 600;
+}
+
+.amortizationSection {
+  margin-top: 2.5rem;
+  background: rgba(0, 0, 0, 0.25);
+  border-radius: 12px;
+  padding: 1.8rem;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.amortizationSection h3 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: white;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.tableContainer {
+  overflow-x: auto;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.amortizationTable {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 600px;
+}
+
+.amortizationTable th,
+.amortizationTable td {
+  padding: 1rem;
+  text-align: center;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.amortizationTable th {
+  background: rgba(0, 0, 0, 0.3);
+  color: #4facfe;
+  font-weight: 600;
+  font-size: 1.05rem;
+}
+
+.amortizationTable tr:last-child td {
+  border-bottom: none;
+}
+
+.amortizationTable td {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.fullScheduleNote {
+  text-align: center;
+  margin-top: 1.2rem;
+  color: rgba(255, 255, 255, 0.7);
+  font-style: italic;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 1rem;
+  }
+  
+  .calculatorCard {
+    padding: 1.5rem;
+  }
+  
+  .title {
+    font-size: 2rem;
+  }
+  
+  .description {
+    font-size: 1rem;
+  }
+  
+  .charts {
+    grid-template-columns: 1fr;
+  }
+  
+  .resultItem {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.3rem;
+  }
+  
+  .resultItem span:first-child {
+    font-weight: 500;
+  }
+}
