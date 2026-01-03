@@ -1,3 +1,9 @@
-# https://www.robotstxt.org/robotstxt.html
+# *
 User-agent: *
-Disallow:
+Allow: /
+
+# Host
+Host: https://www.loancalculatorplanner.com
+
+# Sitemaps
+Sitemap: https://www.loancalculatorplanner.com/sitemap.xml
