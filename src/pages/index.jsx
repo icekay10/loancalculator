@@ -180,7 +180,7 @@ export default function Home() {
             </p>
             
             <div className={styles.ctaContainer}>
-              <Link href="/calculator" className={styles.primaryButton}>
+              <Link href="/free-loan-calculator" className={styles.primaryButton}>
                 Start Calculating Now - 100% Free
               </Link>
               <Link href="/about" className={styles.secondaryButton}>
