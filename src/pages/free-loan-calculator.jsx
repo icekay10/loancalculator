@@ -203,7 +203,9 @@ export default function Calculator() {
         
         <form onSubmit={calculateLoan} className={styles.form}>
           <div className={styles.inputGroup}>
-            <label htmlFor="loanAmount">Loan Amount ($)</label>
+            <label htmlFor="loanAmount" className={styles.inputGroupLabel}>
+              Loan Amount ($)
+            </label>
             <input
               type="text"
               id="loanAmount"
@@ -218,7 +220,9 @@ export default function Calculator() {
           </div>
           
           <div className={styles.inputGroup}>
-            <label htmlFor="interestRate">Annual Interest Rate (%)</label>
+            <label htmlFor="interestRate" className={styles.inputGroupLabel}>
+              Annual Interest Rate (%)
+            </label>
             <input
               type="text"
               id="interestRate"
@@ -233,7 +237,9 @@ export default function Calculator() {
           </div>
           
           <div className={styles.inputGroup}>
-            <label htmlFor="loanTerm">Loan Term (Years)</label>
+            <label htmlFor="loanTerm" className={styles.inputGroupLabel}>
+              Loan Term (Years)
+            </label>
             <input
               type="text"
               id="loanTerm"
@@ -257,84 +263,41 @@ export default function Calculator() {
         {results && (
           <>
             <div className={styles.results}>
-              <h2>Loan Summary</h2>
-              <div className={styles.resultItem}>
-                <span>Monthly Payment:</span>
-                <span>${results.monthlyPayment}</span>
-              </div>
-              <div className={styles.resultItem}>
-                <span>Total Payment:</span>
-                <span>${results.totalPayment}</span>
-              </div>
-              <div className={styles.resultItem}>
-                <span>Total Interest:</span>
-                <span>${results.totalInterest}</span>
-              </div>
-              <div className={styles.resultItem}>
-                <span>Loan Amount:</span>
-                <span>${results.principal}</span>
-              </div>
-              <div className={styles.resultItem}>
-                <span>Interest Rate:</span>
-                <span>{results.interestRate}%</span>
-              </div>
-              <div className={styles.resultItem}>
-                <span>Loan Term:</span>
-                <span>{results.loanTerm} years</span>
+              <h2 className={styles.resultsTitle}>Loan Summary</h2>
+              <div className={styles.resultsGrid}>
+                <div className={styles.resultItem}>
+                  <span className={styles.resultItemLabel}>Monthly Payment:</span>
+                  <span className={styles.resultItemValue}>${results.monthlyPayment}</span>
+                </div>
+                <div className={styles.resultItem}>
+                  <span className={styles.resultItemLabel}>Total Payment:</span>
+                  <span className={styles.resultItemValue}>${results.totalPayment}</span>
+                </div>
+                <div className={styles.resultItem}>
+                  <span className={styles.resultItemLabel}>Total Interest:</span>
+                  <span className={styles.resultItemValue}>${results.totalInterest}</span>
+                </div>
+                <div className={styles.resultItem}>
+                  <span className={styles.resultItemLabel}>Loan Amount:</span>
+                  <span className={styles.resultItemValue}>${results.principal}</span>
+                </div>
+                <div className={styles.resultItem}>
+                  <span className={styles.resultItemLabel}>Interest Rate:</span>
+                  <span className={styles.resultItemValue}>{results.interestRate}%</span>
+                </div>
+                <div className={styles.resultItem}>
+                  <span className={styles.resultItemLabel}>Loan Term:</span>
+                  <span className={styles.resultItemValue}>{results.loanTerm} years</span>
+                </div>
               </div>
             </div>
 
             <div className={styles.charts}>
               <div className={styles.chartContainer}>
-                <h3>Loan Breakdown</h3>
-                <Bar 
-                  data={chartData?.bar} 
-                  options={{
-                    responsive: true,
-                    plugins: {
-                      legend: { position: 'top' },
-                      title: { display: false }
-                    },
-                    scales: {
-                      y: {
-                        ticks: {
-                          callback: (value) => `$${formatNumber(value)}`
-                        }
-                      }
-                    }
-                  }} 
-                />
-              </div>
-
-              <div className={styles.chartContainer}>
-                <h3>Payment Composition</h3>
-                <Pie 
-                  data={chartData?.pie} 
-                  options={{
-                    responsive: true,
-                    plugins: {
-                      legend: { position: 'top' },
-                      tooltip: {
-                        callbacks: {
-                          label: (context) => {
-                            const label = context.label || '';
-                            const value = context.parsed;
-                            const total = context.dataset.data.reduce((a, b) => a + b, 0);
-                            const percentage = Math.round((value / total) * 100);
-                            return `${label}: ${percentage}% ($${formatNumber(value)})`;
-                          }
-                        }
-                      }
-                    }
-                  }} 
-                />
-              </div>
-
-              {amortizationSchedule.length > 0 && (
-                <div className={styles.chartContainer}>
-                  <h3>First Year Payment Breakdown</h3>
+                <h3 className={styles.chartTitle}>Loan Breakdown</h3>
+                <div className={styles.chartWrapper}>
                   <Bar 
-                    data={chartData?.paymentDistribution} 
+                    data={chartData?.bar} 
                     options={{
                       responsive: true,
                       plugins: {
@@ -342,36 +305,87 @@ export default function Calculator() {
                         title: { display: false }
                       },
                       scales: {
-                        x: { stacked: true },
-                        y: { stacked: true, ticks: { callback: (value) => `$${formatNumber(value)}` } }
+                        y: {
+                          ticks: {
+                            callback: (value) => `$${formatNumber(value)}`
+                          }
+                        }
                       }
                     }} 
                   />
+                </div>
+              </div>
+
+              <div className={styles.chartContainer}>
+                <h3 className={styles.chartTitle}>Payment Composition</h3>
+                <div className={styles.chartWrapper}>
+                  <Pie 
+                    data={chartData?.pie} 
+                    options={{
+                      responsive: true,
+                      plugins: {
+                        legend: { position: 'top' },
+                        tooltip: {
+                          callbacks: {
+                            label: (context) => {
+                              const label = context.label || '';
+                              const value = context.parsed;
+                              const total = context.dataset.data.reduce((a, b) => a + b, 0);
+                              const percentage = Math.round((value / total) * 100);
+                              return `${label}: ${percentage}% ($${formatNumber(value)})`;
+                            }
+                          }
+                        }
+                      }
+                    }} 
+                  />
+                </div>
+              </div>
+
+              {amortizationSchedule.length > 0 && (
+                <div className={styles.chartContainer}>
+                  <h3 className={styles.chartTitle}>First Year Payment Breakdown</h3>
+                  <div className={styles.chartWrapper}>
+                    <Bar 
+                      data={chartData?.paymentDistribution} 
+                      options={{
+                        responsive: true,
+                        plugins: {
+                          legend: { position: 'top' },
+                          title: { display: false }
+                        },
+                        scales: {
+                          x: { stacked: true },
+                          y: { stacked: true, ticks: { callback: (value) => `$${formatNumber(value)}` } }
+                        }
+                      }} 
+                    />
+                  </div>
                 </div>
               )}
             </div>
 
             <div className={styles.amortizationSection}>
-              <h3>Amortization Schedule (First 12 Payments)</h3>
+              <h3 className={styles.amortizationTitle}>Amortization Schedule (First 12 Payments)</h3>
               <div className={styles.tableContainer}>
                 <table className={styles.amortizationTable}>
                   <thead>
                     <tr>
-                      <th>Payment #</th>
-                      <th>Payment</th>
-                      <th>Principal</th>
-                      <th>Interest</th>
-                      <th>Balance</th>
+                      <th className={styles.amortizationTableHeader}>Payment #</th>
+                      <th className={styles.amortizationTableHeader}>Payment</th>
+                      <th className={styles.amortizationTableHeader}>Principal</th>
+                      <th className={styles.amortizationTableHeader}>Interest</th>
+                      <th className={styles.amortizationTableHeader}>Balance</th>
                     </tr>
                   </thead>
                   <tbody>
                     {amortizationSchedule.slice(0, 12).map((payment) => (
-                      <tr key={payment.paymentNumber}>
-                        <td>{payment.paymentNumber}</td>
-                        <td>${formatNumber(payment.payment)}</td>
-                        <td>${formatNumber(payment.principal)}</td>
-                        <td>${formatNumber(payment.interest)}</td>
-                        <td>${formatNumber(payment.balance)}</td>
+                      <tr key={payment.paymentNumber} className={styles.amortizationTableRow}>
+                        <td className={styles.amortizationTableData}>{payment.paymentNumber}</td>
+                        <td className={styles.amortizationTableData}>${formatNumber(payment.payment)}</td>
+                        <td className={styles.amortizationTableData}>${formatNumber(payment.principal)}</td>
+                        <td className={styles.amortizationTableData}>${formatNumber(payment.interest)}</td>
+                        <td className={styles.amortizationTableData}>${formatNumber(payment.balance)}</td>
                       </tr>
                     ))}
                   </tbody>
